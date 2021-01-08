@@ -169,6 +169,9 @@ struct cam_cmd_probe {
 	uint32_t    data_mask;
 	uint16_t    camera_id;
 	uint16_t    reserved;
+#if (defined CONFIG_MACH_XIAOMI_SURYA)
+	char	    sensorName[32];
+#endif
 } __attribute__((packed));
 
 /**
