@@ -70,6 +70,9 @@
 #ifdef CONFIG_MACH_XIAOMI_PHOENIX
 #include "xiaomi/phoenixconf.h"
 #endif
+#ifdef CONFIG_MACH_XIAOMI_SURYA
+#include "xiaomi/suryaautoconf.h"
+#endif
 #ifdef CONFIG_MACH_XIAOMI_SWEET
 #include "xiaomi/sweetconf.h"
 #endif
